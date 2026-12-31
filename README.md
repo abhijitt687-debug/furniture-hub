@@ -11,3 +11,9 @@ Markdown
 ##Branching Strategy
 main: stable code
 feature branches : individual featuress
+
+##features 
+catlock 
+customer order management
+billing management
+sells records
